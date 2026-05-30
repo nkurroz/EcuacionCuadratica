@@ -1,0 +1,15 @@
+C:\Users\norae\OneDrive\Documentos\Programación Aparte\C#\EcuacionCuadratica\bin\Debug\net10.0\EcuacionCuadratica.exe
+C:\Users\norae\OneDrive\Documentos\Programación Aparte\C#\EcuacionCuadratica\bin\Debug\net10.0\EcuacionCuadratica.deps.json
+C:\Users\norae\OneDrive\Documentos\Programación Aparte\C#\EcuacionCuadratica\bin\Debug\net10.0\EcuacionCuadratica.runtimeconfig.json
+C:\Users\norae\OneDrive\Documentos\Programación Aparte\C#\EcuacionCuadratica\bin\Debug\net10.0\EcuacionCuadratica.dll
+C:\Users\norae\OneDrive\Documentos\Programación Aparte\C#\EcuacionCuadratica\bin\Debug\net10.0\EcuacionCuadratica.pdb
+C:\Users\norae\OneDrive\Documentos\Programación Aparte\C#\EcuacionCuadratica\obj\Debug\net10.0\EcuacionCuadratica.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\norae\OneDrive\Documentos\Programación Aparte\C#\EcuacionCuadratica\obj\Debug\net10.0\EcuacionCuadratica.AssemblyInfoInputs.cache
+C:\Users\norae\OneDrive\Documentos\Programación Aparte\C#\EcuacionCuadratica\obj\Debug\net10.0\EcuacionCuadratica.AssemblyInfo.cs
+C:\Users\norae\OneDrive\Documentos\Programación Aparte\C#\EcuacionCuadratica\obj\Debug\net10.0\EcuacionCuadratica.csproj.CoreCompileInputs.cache
+C:\Users\norae\OneDrive\Documentos\Programación Aparte\C#\EcuacionCuadratica\obj\Debug\net10.0\EcuacionCuadratica.sourcelink.json
+C:\Users\norae\OneDrive\Documentos\Programación Aparte\C#\EcuacionCuadratica\obj\Debug\net10.0\EcuacionCuadratica.dll
+C:\Users\norae\OneDrive\Documentos\Programación Aparte\C#\EcuacionCuadratica\obj\Debug\net10.0\refint\EcuacionCuadratica.dll
+C:\Users\norae\OneDrive\Documentos\Programación Aparte\C#\EcuacionCuadratica\obj\Debug\net10.0\EcuacionCuadratica.pdb
+C:\Users\norae\OneDrive\Documentos\Programación Aparte\C#\EcuacionCuadratica\obj\Debug\net10.0\EcuacionCuadratica.genruntimeconfig.cache
+C:\Users\norae\OneDrive\Documentos\Programación Aparte\C#\EcuacionCuadratica\obj\Debug\net10.0\ref\EcuacionCuadratica.dll
